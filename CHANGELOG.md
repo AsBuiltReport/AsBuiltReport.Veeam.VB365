@@ -9,13 +9,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.1] - Unreleased
 
+### Added
+
+- Add contributing guidelines, security policy, and update README and CHANGELOG for version 0.4.1
+
 ### Changed
 
-- Change module version to 0.4.1 in manifest
-- Update actions/checkout to v7 in workflows
-- Update zentered/bluesky-post-action to v0.4.3 in workflows
-- Upgrade the `AsBuiltReport.Diagram` module to version `1.0.14`
-- Upgrade the `AsBuiltReport.Chart` module to version `0.3.6`
+- Update the module manifest version to `0.4.1`
+- Upgrade `actions/checkout` to v7 across GitHub Actions workflows
+- Upgrade `zentered/bluesky-post-action` to v0.4.3 across GitHub Actions workflows
+- Upgrade `AsBuiltReport.Diagram` to version `1.0.14`
+- Upgrade `AsBuiltReport.Chart` to version `0.3.6`
 
 ## [0.4.0] - 2026-05-20
 

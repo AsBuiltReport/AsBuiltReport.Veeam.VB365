@@ -22,9 +22,9 @@
 <!-- ********** DO NOT EDIT THESE LINKS ********** -->
 
 > [!WARNING]
-> I was recently contacted regarding the status of this project. Maintaining this report and the associated tools requires significant time and resources. If you would like to help keep this project active, please consider supporting its development by donating through Ko-fi.
-
-#### This project is community maintained and has no sponsorship from Veeam, its employees, or any of its affiliates.
+> This community-maintained project is currently seeking a maintainer to help sustain ongoing development, address issues, review contributions, and keep compatibility with current Veeam Backup for Microsoft 365 releases.
+>
+> Maintainers and contributors can help by reporting issues, submitting pull requests, improving documentation, and testing new releases. This project has no sponsorship or direct support from Veeam, its employees, or any of its affiliates.
 
 Veeam VB365 As Built Report is a PowerShell module that works in conjunction with [AsBuiltReport.Core](https://github.com/AsBuiltReport/AsBuiltReport.Core).
 
@@ -58,8 +58,8 @@ The Veeam VB365 As Built Report supports the following Veeam Backup for Microsof
 
 This report is compatible with the following PowerShell versions:
 
-| Windows PowerShell 5.1 | PowerShell 7 |
-| :--------------------: | :----------: |
+| Windows PowerShell 5.1 |    PowerShell 7    |
+| :--------------------: | :----------------: |
 |   :white_check_mark:   | :white_check_mark: |
 
 ## <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/system-requirements.svg" alt="" width="24" height="24" align="top"> System Requirements
